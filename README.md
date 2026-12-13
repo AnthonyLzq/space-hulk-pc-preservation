@@ -5,6 +5,7 @@
 Working preservation and playability restoration for **Space Hulk** (1993, DOS, Electronic Arts), tested on the ROG Ally X with DOSBox Staging 0.83.1.
 
 - Portfolio guide: https://anthonylzq.dev/preservation/space-hulk
+- Archive.org item: https://archive.org/details/space-hulk-pc-preservation-pack-v2
 
 ## Contents
 
