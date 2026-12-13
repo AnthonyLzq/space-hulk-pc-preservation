@@ -1,3 +1,5 @@
+![Space Hulk cover art](assets/space-hulk-cover-2.png)
+
 # Space Hulk PC Preservation (1993)
 
 Working preservation and playability restoration for **Space Hulk** (1993, DOS, Electronic Arts), tested on the ROG Ally X with DOSBox Staging 0.83.1.
